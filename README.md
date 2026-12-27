@@ -1,53 +1,23 @@
-# 👋 Hi, I'm Norah
+<div align="center">
 
-## 🎓 Cybersecurity Graduate | SOC Enthusiast | GRC & ISO 27001 Basics
+<img width="100%" alt="N0x, watching the logs so you don't have to" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b1d6e,100:00c2a8&height=210&text=N0x&fontColor=ffffff&fontSize=72&fontAlignY=36&desc=watching%20the%20logs%20so%20you%20don't%20have%20to&descAlignY=58&descSize=17&animation=fadeIn" />
 
-I am a recent Cybersecurity graduate with **practical foundational knowledge** in information security. Passionate about SOC environments and developing skills in **security monitoring and event analysis**. Eager to gain hands-on experience and apply my learning to protect systems and networks.
+<img alt="whoami: Norah, blue team in the making" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=00C2A8&center=true&vCenter=true&width=560&height=45&lines=%24+whoami+%E2%86%92+Norah;%24+status+%E2%86%92+blue+team+in+the+making;%24+now+%E2%86%92+chasing+odd+logs+in+Splunk" />
 
-**Currently focusing on:**  
-- SOC operations  
-- Security event analysis  
-- Practical cybersecurity skills  
+<br>
 
-**My approach:** Curious, detail-oriented, and committed to continuous learning
+<img alt="Linux, Bash, Python, GitHub" src="https://skillicons.dev/icons?i=linux,bash,python,github&theme=dark" />
 
----
+<img alt="Splunk" src="https://img.shields.io/badge/Splunk-3b1d6e?style=for-the-badge&logo=splunk&logoColor=white" /> <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1f5f8b?style=for-the-badge&logo=wireshark&logoColor=white" /> <img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-00897b?style=for-the-badge&logo=tryhackme&logoColor=white" />
 
-## 📚 Education & Background
+### 🛰️ explore
 
-- Bachelor's Degree in Cybersecurity  
-- Basic understanding of network security and monitoring  
-- Exposure to cybersecurity tools and practices  
-- Introductory knowledge of GRC frameworks and ISO 27001  
+<a href="https://github.com/iilln/Graduation-Project"><img alt="Harmful Content Filter: Arabic and English NLP" src="https://img.shields.io/badge/🛡️_Harmful_Content_Filter-Arabic_+_English_NLP-3b1d6e?style=for-the-badge&labelColor=161b22" /></a>
 
----
+<a href="https://github.com/iilln/Linux-Commands-Guide"><img alt="Linux Commands Guide in Arabic" src="https://img.shields.io/badge/🐧_Linux_Commands_Guide-in_Arabic-00897b?style=for-the-badge&labelColor=161b22" /></a>
 
-## 💻 Learning & Development
+<a href="https://www.linkedin.com/in/iilln"><img alt="Say hi on LinkedIn" src="https://img.shields.io/badge/💬_Say_hi-LinkedIn-0A66C2?style=for-the-badge&labelColor=161b22" /></a>
 
-- Network traffic analysis using **Wireshark**  
-- Introductory incident response workflows  
-- Hands-on practice with **Splunk** for log monitoring and event analysis  
-- Working in **Linux** environments  
-- Learning through platforms like TryHackMe and other practical labs  
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:00c2a8,50:3b1d6e,100:0d1117&height=110" />
 
----
-
-## ⚙️ Technical Skills
-
-- 🕵️‍♀️ **Wireshark** — Network traffic and packet analysis  
-- 🐧 **Linux** — Terminal basics, file management, and system navigation  
-- 🔐 **Splunk (SIEM)** — Basic knowledge of log analysis and event monitoring  
-- 🌐 **Network Security** — Understanding core concepts and protocols  
-- 🐍 **Python** — Beginner level, scripting for simple automation tasks (in progress)  
-
----
-
-## 📞 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/norah-alhafix)
-
----
-## 🚀 Career Goals
-
-Looking for **entry-level opportunities in cybersecurity**, especially in SOC environments, where I can **apply my skills, contribute to real projects**, and continue to **grow as a cybersecurity professional**.
-
+</div>
